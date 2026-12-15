@@ -33,6 +33,7 @@ public:
 	void OnInit() override;
 	void OnRender() override;
 	void OnMapLoad() override;
+	void OnStateChange(int NewState, int OldState) override;
 
 	virtual CCamera *GetCurCamera();
 
